@@ -6,6 +6,20 @@
 
 ---
 
+## 🖥 WHAT IT LOOKS LIKE
+
+<img src="GitAssets/akaui.png" alt="main" width="50%">
+<img src="GitAssets/akazoom.png" alt="main" width="50%">
+
+Three vertical panels:
+- **Left** — progress, server log, hardware, server control, AKAMFY bar.
+- **Center** — tabs (MAiN / VENVs / MODELs / NODEs / FLOWs / TOOLs / WHEELs) or the embedded ComfyUI browser.
+- **Right** — AKASHI, logo, Venv Console.
+
+Top — terminal status line. Bottom — ZOOM, MINIMIZE, REFRESH, TERMINATE.
+
+---
+
 ## 🧙 INSTALLATION (WIZARD)
 
 1. Download `AKA_Setup.exe` from **Releases**.
@@ -38,20 +52,6 @@ Nothing to configure by hand. If Git/Python can't be installed (no internet) —
 | **AKAMFY** | Embedded ComfyUI browser (WebView2) right in the center of the window. RELOAD, DEV button for DevTools. |
 | **AKASHI** | Onboard computer: menu, CMD, synthesizer, voice notifications, scheduler, ARKANOID and easter eggs. |
 | **Monitors** | Server Monitor (server log with WRN/ERR counters), HW Monitor (CPU/GPU/RAM/temp + **PURGE VRAM**), Progress Panel (ABORT any operation). |
-
----
-
-## 🖥 WHAT IT LOOKS LIKE
-
-<img src="GitAssets/akaui.png" alt="main" width="50%">
-<img src="GitAssets/akazoom.png" alt="main" width="50%">
-
-Three vertical panels:
-- **Left** — progress, server log, hardware, server control, AKAMFY bar.
-- **Center** — tabs (MAiN / VENVs / MODELs / NODEs / FLOWs / TOOLs / WHEELs) or the embedded ComfyUI browser.
-- **Right** — AKASHI, logo, Venv Console.
-
-Top — terminal status line. Bottom — ZOOM, MINIMIZE, REFRESH, TERMINATE.
 
 ---
 
